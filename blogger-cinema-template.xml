@@ -29,13 +29,13 @@
 <Variable name="playerbg" description="لون خلفية المشغل" type="color" default="#000000" value="#000000"/>
 <Variable name="overlay" description="لون الطبقة الشفافة" type="string" default="rgba(0,0,0,.72)" value="rgba(0,0,0,.72)"/>
 <Variable name="fontmain" description="الخط الأساسي" type="font" default="Cairo, Tahoma, sans-serif" value="Cairo, Tahoma, sans-serif"/>
-<Variable name="containerw" description="عرض المحتوى بالبكسل" type="integer" default="1320" value="1320"/>
-<Variable name="radius" description="استدارة البطاقات" type="integer" default="14" value="14"/>
-<Variable name="btnradius" description="استدارة الأزرار" type="integer" default="10" value="10"/>
-<Variable name="heroh" description="ارتفاع السلايدر الرئيسي" type="integer" default="440" value="440"/>
-<Variable name="reelw" description="عرض بطاقة الريلز" type="integer" default="180" value="180"/>
-<Variable name="gridcols" description="أعمدة الشبكة على الديسكتوب" type="integer" default="5" value="5"/>
-<Variable name="gap" description="المسافة بين البطاقات" type="integer" default="16" value="16"/>
+<Variable name="containerw" description="عرض المحتوى بالبكسل" type="string" default="1320" value="1320"/>
+<Variable name="radius" description="استدارة البطاقات" type="string" default="14" value="14"/>
+<Variable name="btnradius" description="استدارة الأزرار" type="string" default="10" value="10"/>
+<Variable name="heroh" description="ارتفاع السلايدر الرئيسي" type="string" default="440" value="440"/>
+<Variable name="reelw" description="عرض بطاقة الريلز" type="string" default="180" value="180"/>
+<Variable name="gridcols" description="أعمدة الشبكة على الديسكتوب" type="string" default="5" value="5"/>
+<Variable name="gap" description="المسافة بين البطاقات" type="string" default="16" value="16"/>
 <Variable name="accentgrad" description="تدرج اللون المميز" type="string" default="linear-gradient(135deg,#8b5cf6,#ff3d71)" value="linear-gradient(135deg,#8b5cf6,#ff3d71)"/>
 <Variable name="cardshadow" description="ظل البطاقات" type="string" default="0 10px 30px rgba(0,0,0,.35)" value="0 10px 30px rgba(0,0,0,.35)"/>
 */
